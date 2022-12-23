@@ -1,1 +1,1 @@
-Placeholder
+![Coderdojo](https://github.com/kinsaledojo/coderdojo/wiki/images/coderdojo.png)Placeholder
